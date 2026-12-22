@@ -1,8 +1,6 @@
 # Catholic Calendar
 
-**Current published release: v0.1.0-beta.2 “Ivory Delta” — released 3 November 2026**
-
-**In development: v0.1.0-beta.3 “Spring Monolith” — not yet released**
+**Current published release: v0.1.0-beta.3 “Spring Monolith” — released 22 December 2026**
 
 A reusable Roman Catholic calendar proof of concept built in TypeScript. It derives selected movable celebrations and periods, applies a curated set of General Roman Calendar precedence and transfer rules, and exposes the resulting state through a compact display API, an interactive tester and a Year Overview.
 

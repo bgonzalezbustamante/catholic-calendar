@@ -19,7 +19,8 @@ export const releases: ReleaseNote[] = [
   {
     version: 'v0.1.0-beta.3',
     codename: 'Spring Monolith',
-    status: 'In development',
+    status: 'Released',
+    releasedOn: '2026-12-22',
     summary:
       'Spring Monolith adds Mary, Untier of Knots to the calendar, resolves published security advisories and strengthens the protection of the site and its repository.',
     sections: [

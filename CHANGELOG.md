@@ -2,9 +2,9 @@
 
 All notable changes to this project are documented here. The format follows Keep a Changelog and the project uses Semantic Versioning.
 
-## [Unreleased]
+## [0.1.0-beta.3] — Spring Monolith — 2026-12-22
 
-Planned as v0.1.0-beta.3 “Spring Monolith”. It ships with version `0.2.0-beta.1` of the npm package.
+This release ships with version `0.2.0-beta.1` of the npm package.
 
 ### Added
 
@@ -154,7 +154,7 @@ The full audit behind this release is recorded in `docs/AUDIT-beta.2.md`.
 - Period boundaries are date-level approximations; Holy Thursday and Easter Sunday intentionally expose overlapping contextual periods.
 - The selected observance set is curated rather than a complete General Roman Calendar or local proper calendar.
 
-[Unreleased]: https://github.com/bgonzalezbustamante/catholic-calendar/compare/v0.1.0-beta.2...HEAD
+[0.1.0-beta.3]: https://github.com/bgonzalezbustamante/catholic-calendar/compare/v0.1.0-beta.2...v0.1.0-beta.3
 [0.1.0-beta.2]: https://github.com/bgonzalezbustamante/catholic-calendar/compare/v0.1.0-beta.1...v0.1.0-beta.2
 [0.1.0-beta.1]: https://github.com/bgonzalezbustamante/catholic-calendar/compare/v0.1.0-alpha.1...v0.1.0-beta.1
 [0.1.0-alpha.1]: https://github.com/bgonzalezbustamante/catholic-calendar/releases/tag/v0.1.0-alpha.1
