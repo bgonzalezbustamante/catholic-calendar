@@ -17,6 +17,36 @@ export type ReleaseNote = {
 
 export const releases: ReleaseNote[] = [
   {
+    version: 'v0.1.0-beta.3',
+    codename: 'Spring Monolith',
+    status: 'In development',
+    summary:
+      'Spring Monolith adds Mary, Untier of Knots to the calendar, resolves published security advisories and strengthens the protection of the site and its repository.',
+    sections: [
+      {
+        title: 'Calendar engine',
+        items: [
+          'Adds Mary, Untier of Knots on 28 September as a curated optional memorial, with its Spanish name, María Desatanudos.',
+          'Gives the npm package its own version line, starting with 0.2.0-beta.1.',
+        ],
+      },
+      {
+        title: 'Interface',
+        items: [
+          'Adds a page for addresses that do not exist, with the penguin illustration.',
+          'Adds a sitemap so that search engines can index the page.',
+        ],
+      },
+      {
+        title: 'Security and checks',
+        items: [
+          'Updates Next.js, sends security headers on every page and switches off the unused image optimiser.',
+          'Requires passing checks before any change is merged, scans the code automatically and tests on Node 22, 24 and 26.',
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.1.0-beta.2',
     codename: 'Ivory Delta',
     status: 'Released',

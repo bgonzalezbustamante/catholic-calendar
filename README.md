@@ -2,6 +2,8 @@
 
 **Current published release: v0.1.0-beta.2 “Ivory Delta” — released 3 November 2026**
 
+**In development: v0.1.0-beta.3 “Spring Monolith” — not yet released**
+
 A reusable Roman Catholic calendar proof of concept built in TypeScript. It derives selected movable celebrations and periods, applies a curated set of General Roman Calendar precedence and transfer rules, and exposes the resulting state through a compact display API, an interactive tester and a Year Overview.
 
 The calendar engine is UI-agnostic and lives under `lib/catholic-calendar/`. The Next.js application in this repository is a demonstration and validation surface rather than a dependency of the engine.
@@ -72,7 +74,7 @@ The package is prepared as `@bgonzalezbustamante/catholic-calendar` with zero ru
 npm install @bgonzalezbustamante/catholic-calendar@beta
 ```
 
-Beta releases are distributed through the `beta` npm channel, and the alpha remains available through `@alpha`. Prerelease consumers should use an explicit channel or exact version rather than relying on `latest`. The package publishes CommonJS JavaScript together with TypeScript declarations; ESM projects can import its named exports in Node. Package contents are restricted to the compiled engine, package README and MIT licence; the Next.js demonstration application is not included.
+The package has its own version line, separate from this repository's releases; `CHANGELOG.md` records which package version ships with each one. Beta releases are distributed through the `beta` npm channel, and the alpha remains available through `@alpha`. Prerelease consumers should use an explicit channel or exact version rather than relying on `latest`. The package publishes CommonJS JavaScript together with TypeScript declarations; ESM projects can import its named exports in Node. Package contents are restricted to the compiled engine, package README and MIT licence; the Next.js demonstration application is not included.
 
 Validate the package locally with:
 
