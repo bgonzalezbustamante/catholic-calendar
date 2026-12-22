@@ -139,6 +139,12 @@ The curated set includes universal Marian observances relevant to the intended s
 - Our Lady of Loreto — 10 December, optional memorial; represented from 2019, when it was inscribed in the General Roman Calendar.
 - Our Lady of Guadalupe — 12 December, optional memorial in the General Roman Calendar; represented from 2002 in this PoC.
 - Blessed Virgin Mary, Mother of the Church — Monday after Pentecost; represented from 2018.
+- Mary, Untier of Knots (Undoer of Knots; `María Desatanudos` in Spanish) — 28 September. This title is **not** in the General Roman Calendar, which lists Saint Wenceslaus and Saints Lawrence Ruiz and Companions on that day. As with Saint Bernadette, the PoC includes it as a curated optional memorial rather than assigning a universal rank. The date is the one widely kept for the devotion to the image venerated in Augsburg since about 1700. The devotion is also celebrated on 8 December, a date not used here because it belongs to the Immaculate Conception.
+
+References for Mary, Untier of Knots:
+- EWTN News, on the devotion, its origin in Augsburg and its 28 September observance: https://www.ewtnnews.com/vatican/pope-francis-and-our-lady-undoer-of-knots
+- EWTN News (Spanish), on the image in St. Peter am Perlach, Augsburg, and the 8 December celebration: https://www.ewtnnews.com/es/mundo/cada-8-de-diciembre-se-celebra-a-la-virgen-desatanudos-la-inmaculada-que-desata-problemas-y-males
+- Universal Calendar, September, which does not list this title: https://www.liturgyoffice.org.uk/Calendar/Universal/SepUC.shtml
 
 Vatican News, Presentation of the Blessed Virgin Mary (21 November): https://www.vaticannews.va/en/liturgical-holidays/presentation-of-the-blessed-virgin-mary-.html
 

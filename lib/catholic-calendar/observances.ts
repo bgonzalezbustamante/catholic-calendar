@@ -43,6 +43,7 @@ const SPANISH_OBSERVANCE_NAMES: Record<string, string> = {
   'nativity-of-mary': 'Natividad de la Santísima Virgen María',
   'exaltation-holy-cross': 'Exaltación de la Santa Cruz',
   'our-lady-of-sorrows': 'Nuestra Señora de los Dolores',
+  'mary-untier-of-knots': 'María Desatanudos',
   'archangels': 'Santos Miguel, Gabriel y Rafael, arcángeles',
   'st-francis-assisi': 'San Francisco de Asís',
   'our-lady-of-the-rosary': 'Nuestra Señora del Rosario',
@@ -364,6 +365,13 @@ function buildObservancesForYear(year: number): CalendarObservance[] {
       category: 'marian',
       rank: 'memorial',
       precedence: 10,
+    }),
+    fixed(year, 9, 28, {
+      id: 'mary-untier-of-knots',
+      name: 'Mary, Untier of Knots',
+      category: 'marian',
+      rank: 'optional-memorial',
+      precedence: 12,
     }),
     fixed(year, 9, 29, {
       id: 'archangels',
