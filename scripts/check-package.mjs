@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { execSync } from 'node:child_process'
-import { readdirSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { pathToFileURL } from 'node:url'
 
@@ -16,6 +16,13 @@ assert.equal(state.primaryObservance?.id, 'nativity-of-mary')
 assert.equal(
   calendar.getCalendarDisplaySummary(state).text,
   "Nativity of the Blessed Virgin Mary · St Michael's Lent"
+)
+
+const untierOfKnots = calendar.getCatholicCalendarState('2026-09-28')
+assert.equal(untierOfKnots.primaryObservance?.id, 'mary-untier-of-knots')
+assert.equal(
+  calendar.getCalendarDisplaySummary(untierOfKnots).text,
+  "Mary, Untier of Knots · St Michael's Lent"
 )
 
 const saintFrancisSunday = calendar.getCatholicCalendarState('2026-10-04')
@@ -59,9 +66,15 @@ assert.equal(typeof esm.getCatholicCalendarState, 'function')
 assert.equal(esm.CALENDAR_DISPLAY_MAX_ITEMS, 2)
 
 const packageManifest = require('../packages/catholic-calendar/package.json')
-const rootManifest = require('../package.json')
+const changelog = readFileSync(new URL('../CHANGELOG.md', import.meta.url), 'utf-8')
 assert.equal(packageManifest.name, '@bgonzalezbustamante/catholic-calendar')
-assert.equal(packageManifest.version, rootManifest.version)
+// The package has its own version line; the CHANGELOG records which
+// repository release each package version ships with.
+assert.match(packageManifest.version, /^\d+\.\d+\.\d+(-(alpha|beta|rc)\.\d+)?$/)
+assert.ok(
+  changelog.includes(`\`${packageManifest.version}\``),
+  `CHANGELOG.md does not mention package version ${packageManifest.version}`
+)
 assert.equal(packageManifest.dependencies, undefined)
 assert.equal(
   selfRequire('@bgonzalezbustamante/catholic-calendar/package.json').version,

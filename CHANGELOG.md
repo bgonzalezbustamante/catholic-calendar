@@ -2,15 +2,23 @@
 
 All notable changes to this project are documented here. The format follows Keep a Changelog and the project uses Semantic Versioning.
 
-## [Unreleased]
+## [0.1.0-beta.3] — Spring Monolith — 2026-12-22
+
+This release ships with version `0.2.0-beta.1` of the npm package.
 
 ### Added
 
+- Added Mary, Untier of Knots (`María Desatanudos`) on 28 September as a curated optional memorial. The title is not in the General Roman Calendar; `docs/SOURCES.md` records its status and sources.
+- Added `robots.txt` and `sitemap.xml` to the demonstration app.
 - Added a 404 page with the penguin illustration used across the owner's other sites; the artwork is credited in `THIRD_PARTY_NOTICES.md` under CC BY-NC 4.0.
 - Added security headers on every route: `X-Frame-Options: DENY`, `Content-Security-Policy: frame-ancestors 'none'`, `Referrer-Policy: strict-origin-when-cross-origin` and a restrictive `Permissions-Policy`, with a regression test; the `X-Powered-By` header is no longer sent.
 
 ### Changed
 
+- The npm package now has its own version line, separate from the repository version. Each beta of the package takes the next minor, starting with `0.2.0-beta.1`, and this changelog records which release it ships with.
+- CI also runs on Node 26, and `setup-node` is updated to v7.2.0.
+- Updated the release checklist: check the npm login first, publish from the release tag with an explicit `--tag beta`, and keep `latest` on the newest beta until the first stable release.
+- Removed unused `.state-chip` styles.
 - Dependabot no longer raises major-version upgrades, groups minor and patch npm updates into one weekly pull request and checks GitHub Actions monthly.
 - Added `.nvmrc` (Node 24, the version used locally and the upper CI version; `engines` still allows 22) and `.gitattributes` to keep LF line endings on every platform, as in organisation-site-template.
 - Dependabot security updates for npm now arrive grouped in one pull request, still as soon as an advisory is published, and Dependabot commits and pull request titles carry `[skip netlify]`.
@@ -18,6 +26,9 @@ All notable changes to this project are documented here. The format follows Keep
 
 ### Security
 
+- Updated `next` and `eslint-config-next` from 16.4.6 to 16.5.3, resolving GHSA-4f2j-f7g9-g3gf, GHSA-rq6j-fh97-5944, GHSA-88fg-wmqf-r2vf, GHSA-8887-pcm3-cj28, GHSA-7v27-pfr2-q832, GHSA-v7pf-f7p7-pj9g, GHSA-v3w4-h9c5-whmh and GHSA-ccxq-p9j9-rxm5.
+- Switched off the unused image optimiser, so `/_next/image` no longer answers requests.
+- Refreshed the lockfile to resolve advisories in `semver` (GHSA-rfgr-cjwv-66j6) and, in development tooling only, `vite` (GHSA-p4f5-76q4-ffq7), `cross-spawn` (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f) and `minimatch` (GHSA-3924-r96c-gp9w).
 - Updated `next` and `eslint-config-next` from 16.4.4 to 16.4.6, resolving GHSA-mfr8-8qww-v76h, GHSA-vc7v-qv4w-wrv8, GHSA-vvgp-ww4w-46vf, GHSA-f3mh-rxg3-f5g2, GHSA-7qx7-33qx-rqx2, GHSA-pc58-hwjq-p385 and GHSA-rhh4-g77r-r9qj. Most concern `use cache`, Edge runtime or image-optimisation features that the demonstration app does not use. The npm package has no runtime dependencies and is unaffected.
 - Updated `typescript-eslint` to 8.73.0 in the lockfile, which depends on `minimatch` 11 and resolves GHSA-g3hv-75wg-m249; `npm audit` now reports no vulnerabilities, development tooling included.
 
@@ -143,7 +154,7 @@ The full audit behind this release is recorded in `docs/AUDIT-beta.2.md`.
 - Period boundaries are date-level approximations; Holy Thursday and Easter Sunday intentionally expose overlapping contextual periods.
 - The selected observance set is curated rather than a complete General Roman Calendar or local proper calendar.
 
-[Unreleased]: https://github.com/bgonzalezbustamante/catholic-calendar/compare/v0.1.0-beta.2...HEAD
+[0.1.0-beta.3]: https://github.com/bgonzalezbustamante/catholic-calendar/compare/v0.1.0-beta.2...v0.1.0-beta.3
 [0.1.0-beta.2]: https://github.com/bgonzalezbustamante/catholic-calendar/compare/v0.1.0-beta.1...v0.1.0-beta.2
 [0.1.0-beta.1]: https://github.com/bgonzalezbustamante/catholic-calendar/compare/v0.1.0-alpha.1...v0.1.0-beta.1
 [0.1.0-alpha.1]: https://github.com/bgonzalezbustamante/catholic-calendar/releases/tag/v0.1.0-alpha.1

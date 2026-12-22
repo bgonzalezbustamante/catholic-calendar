@@ -149,6 +149,42 @@ describe('fixed observances', () => {
     })
   })
 
+  it('includes Mary, Untier of Knots on 28 September', () => {
+    const state = getCatholicCalendarState('2026-09-28')
+
+    expect(state.primaryObservance).toMatchObject({
+      id: 'mary-untier-of-knots',
+      name: 'Mary, Untier of Knots',
+      nameEs: 'María Desatanudos',
+      rank: 'optional-memorial',
+      status: 'observed',
+    })
+    expect(formatCalendarStateSummary(state)).toBe(
+      "Mary, Untier of Knots · St Michael's Lent"
+    )
+    expect(getObservanceDisplayIcon(state.primaryObservance!)).toBe('rosary')
+
+    expect(getCatholicCalendarState('2026-09-27').countdown).toMatchObject({
+      date: '2026-09-28',
+      daysUntil: 1,
+      observance: expect.objectContaining({ id: 'mary-untier-of-knots' }),
+    })
+    expect(getCatholicCalendarState('2026-09-29').primaryObservance?.id).toBe(
+      'archangels'
+    )
+  })
+
+  it('impedes Mary, Untier of Knots when 28 September is a Sunday', () => {
+    const state = getCatholicCalendarState('2031-09-28')
+
+    expect(state.primaryObservance).toBeNull()
+    expect(findObservance(2031, 'mary-untier-of-knots')).toMatchObject({
+      status: 'impeded',
+      observedDate: null,
+      impededBy: 'Sunday',
+    })
+  })
+
   it('includes Saint Bernadette and Saint Benedict', () => {
     expect(getCatholicCalendarState('2026-04-16').primaryObservance).toMatchObject({
       id: 'st-bernadette-soubirous',

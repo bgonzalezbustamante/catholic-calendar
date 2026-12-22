@@ -3,6 +3,7 @@ import { Noto_Serif, Roboto } from 'next/font/google'
 import type { ReactNode } from 'react'
 
 import SiteFooter from '@/components/site-footer'
+import { SITE_URL } from '@/lib/site'
 import './globals.css'
 
 const roboto = Roboto({
@@ -22,7 +23,7 @@ const description =
   'Proof-of-concept reusable Catholic calendar engine for selected Roman Catholic observances, movable dates, periods and transfers.'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://catholic.bgonzalezbustamante.com'),
+  metadataBase: new URL(SITE_URL),
   title,
   description,
   openGraph: {

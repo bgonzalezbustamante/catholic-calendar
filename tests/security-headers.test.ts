@@ -7,6 +7,10 @@ describe('security headers', () => {
     expect(nextConfig.poweredByHeader).toBe(false)
   })
 
+  it('keeps the unused image optimiser switched off', () => {
+    expect(nextConfig.images?.unoptimized).toBe(true)
+  })
+
   it('sends frame, referrer and permissions headers on every route', async () => {
     const rules = (await nextConfig.headers?.()) ?? []
     const allRoutes = rules.find((rule) => rule.source === '/:path*')

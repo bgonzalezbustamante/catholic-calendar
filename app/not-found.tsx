@@ -31,7 +31,6 @@ export default function NotFound() {
             height={960}
             sizes="(max-width: 760px) 72vw, 44vw"
             priority
-            unoptimized
           />
         </div>
       </div>
